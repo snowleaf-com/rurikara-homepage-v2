@@ -4072,8 +4072,10 @@ table td {
   display: block;
   width: 100%;
   height: auto;
-  max-width: 420px;
+  aspect-ratio: 16 / 9;
   margin: 0 auto;
+  border-radius: 16px;
+  background: #fff;
   font-family: inherit;
 }
 .homeVisitDirections figcaption,
@@ -4244,4 +4246,11 @@ table td {
 }
 @media (prefers-reduced-motion: reduce) {
   .homeSocialCardLink { transition: none; }
+}
+
+@media (max-width: 768px) {
+  .homeVisitMap {
+    max-width: 420px;
+    aspect-ratio: 420 / 300;
+  }
 }

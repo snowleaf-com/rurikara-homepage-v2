@@ -15,7 +15,7 @@ export function VisitGuide() {
         </div>
         <div class="homeVisitGrid">
           <figure class="homeVisitDirections">
-            <svg class="homeVisitMap" viewBox="0 0 420 300" role="img" aria-labelledby="visit-map-title visit-map-desc">
+            <svg class="homeVisitMap" width="420" height="300" viewBox="0 0 420 300" role="img" aria-labelledby="visit-map-title visit-map-desc">
               <title id="visit-map-title">駐車場と建物北東側の入口の案内図</title>
               <desc id="visit-map-desc">建物の左側と下側に道路があります。駐車場は建物の上側にあり、入口は建物右上の北東側です。</desc>
               <rect width="420" height="300" rx="16" fill="#fff" />
