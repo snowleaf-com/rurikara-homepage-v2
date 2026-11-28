@@ -25,10 +25,10 @@ function SocialIcon({ platform }: { platform: Platform }) {
 }
 
 const ACCOUNTS = [
-  { platform: 'youtube', name: 'YouTube', label: 'メインチャンネル', href: YOUTUBE_CHANNEL },
-  { platform: 'youtube', name: 'YouTube', label: 'サブチャンネル', href: null },
-  { platform: 'instagram', name: 'Instagram', label: 'サブアカウント', href: null },
-  { platform: 'tiktok', name: 'TikTok', label: '公式アカウント', href: null }
+  { platform: 'youtube', name: 'YouTube', label: 'メインチャンネル', handle: null, href: YOUTUBE_CHANNEL },
+  { platform: 'youtube', name: 'YouTube', label: 'サブチャンネル', handle: null, href: null },
+  { platform: 'instagram', name: 'Instagram', label: 'サブアカウント', handle: 'raoc.2026', href: 'https://www.instagram.com/raoc.2026/' },
+  { platform: 'tiktok', name: 'TikTok', label: '公式アカウント', handle: 'rurikara0105', href: 'https://www.tiktok.com/@rurikara0105' }
 ] as const;
 
 export function Social() {
@@ -51,7 +51,7 @@ export function Social() {
                 </div>
                 <h3>{account.name}<span>{account.label}</span></h3>
                 <p class="homeSocialCardBottom">
-                  {account.href ? 'チャンネルを見る' : '公開までお待ちください'}
+                  {account.handle ? `@${account.handle}` : account.href ? 'チャンネルを見る' : '公開までお待ちください'}
                 </p>
               </>
             );
